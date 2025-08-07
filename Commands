@@ -1,0 +1,11 @@
+pip install mkdocs
+mkdocs new my-project
+cd my-project
+
+##Add the yml config in mkdocs.yml and docs
+
+
+pip install mkdocs-material
+mkdocs serve
+mkdocs build
+mkdocs gh-deploy
